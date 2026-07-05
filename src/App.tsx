@@ -112,12 +112,12 @@ export default function App() {
       <nav className={`sticky top-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white shadow-md' : 'bg-white'}`}>
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
           <button onClick={() => scrollTo('home')} className="flex items-center gap-2.5">
-            <div className="w-35 h-35 flex items-center justify-center flex-shrink-0">
+            <div className="w-25 h-15 flex items-center justify-center flex-shrink-0">
               <img
-              src="/dominiontech.png"
+              src="/dominiontech1.png"
               alt="Dominion Tech Icon"
-              width={50}
-              height={50}
+              width={70}
+              height={70}
               className="rounded-lg"
             />
             </div>
