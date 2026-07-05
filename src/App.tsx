@@ -91,11 +91,13 @@ export default function App() {
       <div className="bg-[#111827] text-gray-300 text-xs py-2 px-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-6">
-            <a href="mailto:dominiontech@gmail.com" className="flex items-center gap-1.5 hover:text-white transition-colors">
+            <a href="mailto:dominiontechhq@gmail.com" className="flex items-center gap-1.5 hover:text-white transition-colors">
               <Mail size={15} />
-              dominiontech@gmail.com
+              dominiontechhq@gmail.com
             </a>
-            <button onClick={openWA} className="flex items-center gap-1.5 hover:text-green-400 transition-colors">
+            <button 
+            // onClick={openWA} 
+            className="flex items-center gap-1.5 hover:text-green-400 transition-colors">
               <Phone size={15} />
               +92 332 222 4618 &nbsp;|&nbsp; 24/7 Support
             </button>
@@ -110,13 +112,13 @@ export default function App() {
       <nav className={`sticky top-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white shadow-md' : 'bg-white'}`}>
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
           <button onClick={() => scrollTo('home')} className="flex items-center gap-2.5">
-            <div className="w-35 h-35 !rounded-lg flex items-center justify-center flex-shrink-0">
-              {/* <Shield size={24} className="text-green-500" /> */}
+            <div className="w-35 h-35 flex items-center justify-center flex-shrink-0">
               <img
               src="/dominiontech.png"
               alt="Dominion Tech Icon"
               width={50}
               height={50}
+              className="rounded-lg"
             />
             </div>
             <div className="text-left">
@@ -131,7 +133,9 @@ export default function App() {
                 {link.label}
               </button>
             ))}
-            <button onClick={openWA} className="bg-green-600 hover:bg-green-700 text-white text-sm font-bold px-4 py-2 rounded transition-all hover:scale-105 flex items-center gap-1.5">
+            <button 
+            // onClick={openWA} 
+            className="bg-green-600 hover:bg-green-700 text-white text-sm font-bold px-4 py-2 rounded transition-all hover:scale-105 flex items-center gap-1.5">
               <MessageCircle size={18} />
               START FREE TRIAL
             </button>
@@ -183,7 +187,7 @@ export default function App() {
 
             <div className="flex flex-wrap gap-3 mb-12">
               <button
-                onClick={openWA}
+                // onClick={openWA}
                 className="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-3 rounded text-sm transition-all hover:scale-105 flex items-center gap-2"
               >
                 <MessageCircle size={20} />
@@ -246,7 +250,7 @@ export default function App() {
             </span>
           </div>
           <button
-            onClick={openWA}
+            // onClick={openWA}
             className="bg-white text-green-700 hover:bg-gray-100 font-bold px-5 py-2 rounded text-sm transition-all hover:scale-105 flex items-center gap-2 flex-shrink-0"
           >
             <MessageCircle size={19} />
@@ -271,16 +275,16 @@ export default function App() {
               <p className="text-gray-600 text-sm leading-relaxed mb-6">
                 This clearly differentiates you from standard CCTV systems.
               </p>
-              <div className="w-12 h-1 bg-gray-900 rounded" />
+              <div className="w-full h-1 bg-gray-500 rounded mb-4" />
             </div>
 
             <div className="md:col-span-3">
               <p className="text-green-600 text-xs font-bold tracking-widest uppercase mb-4">Our Services</p>
               <div className="grid gap-4">
-                <div className="border border-gray-200 rounded-lg p-5 hover:shadow-md hover:border-green-300 transition-all">
+                <div className="border border-gray-300 rounded-lg p-5 hover:shadow-md hover:border-green-300 transition-all">
                   <div className="flex items-start gap-3 mb-3">
                     <div className="w-11 h-11 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Camera size={22} className="text-green-600" />
+                      <Camera size={25} className="text-green-600" />
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 text-sm">24/7 Live CCTV Monitoring</h3>
@@ -290,7 +294,7 @@ export default function App() {
                   <div className="grid sm:grid-cols-2 gap-1 ml-14">
                     {['Theft Attempts', 'Safety Violations', 'Suspicious Activities', 'Unauthorized Access', 'Trespassing Incidents', 'Employee Misconduct', 'Operational Irregularities'].map(item => (
                       <div key={item} className="flex items-center gap-1.5 text-xs text-gray-600">
-                        <CheckCircle2 size={15} className="text-green-500 flex-shrink-0" />
+                        <CheckCircle2 size={16} className="text-green-500 flex-shrink-0" />
                         {item}
                       </div>
                     ))}
@@ -298,23 +302,23 @@ export default function App() {
                 </div>
 
                 <div className="grid sm:grid-cols-2 gap-4">
-                  <div className="border border-gray-200 rounded-lg p-5 hover:shadow-md hover:border-green-300 transition-all">
+                  <div className="border border-gray-300 rounded-lg p-5 hover:shadow-md hover:border-green-300 transition-all">
                     <div className="w-11 h-11 bg-green-100 rounded-lg flex items-center justify-center mb-3">
-                      <FileText size={22} className="text-green-600" />
+                      <FileText size={25} className="text-green-600" />
                     </div>
                     <h3 className="font-bold text-gray-900 text-sm mb-2">Incident Reporting</h3>
                     <p className="text-gray-500 text-xs mb-3">Upon detecting unusual activity, our team immediately:</p>
                     {['Documents the incident', 'Provides detailed reports', 'Notifies designated personnel', 'Supports rapid response actions'].map(item => (
                       <div key={item} className="flex items-center gap-1.5 text-xs text-gray-600 mb-1">
-                        <CheckCircle2 size={15} className="text-green-500 flex-shrink-0" />
+                        <CheckCircle2 size={16} className="text-green-500 flex-shrink-0" />
                         {item}
                       </div>
                     ))}
                   </div>
 
-                  <div className="border border-gray-200 rounded-lg p-5 hover:shadow-md hover:border-green-300 transition-all">
+                  <div className="border border-gray-300 rounded-lg p-5 hover:shadow-md hover:border-green-300 transition-all">
                     <div className="w-11 h-11 bg-green-100 rounded-lg flex items-center justify-center mb-3">
-                      <Shield size={22} className="text-green-600" />
+                      <Shield size={25} className="text-green-600" />
                     </div>
                     <h3 className="font-bold text-gray-900 text-sm mb-2">Existing System Integration</h3>
                     <p className="text-gray-500 text-xs leading-relaxed">
@@ -393,13 +397,15 @@ export default function App() {
                 <h3 className="font-bold text-gray-900 mb-2">{s.title}</h3>
                 <p className="text-gray-500 text-sm leading-relaxed mb-4">{s.desc}</p>
                 {s.cta && (
-                  <button onClick={openWA} className="bg-green-600 hover:bg-green-700 text-white text-xs font-bold px-4 py-2 rounded transition-colors flex items-center gap-1.5 mx-auto">
+                  <button 
+                  // onClick={openWA} 
+                  className="bg-green-600 hover:bg-green-700 text-white text-xs font-bold px-4 py-2 rounded transition-colors flex items-center gap-1.5 mx-auto">
                     <MessageCircle size={15} />
                     Start on WhatsApp
                   </button>
                 )}
                 {i < 2 && (
-                  <div className="hidden md:block absolute top-1/3 -right-3 text-green-500 font-bold text-lg z-10">›</div>
+                  <div className="hidden md:block absolute top-1/3 -right-3 text-green-500 font-bold text-lg z-10"></div>
                 )}
               </div>
             ))}
@@ -514,7 +520,7 @@ export default function App() {
                   </p>
                 </div>
                 <button
-                  onClick={openWA}
+                  // onClick={openWA}
                   className="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg text-sm transition-all hover:scale-105 flex items-center justify-center gap-2"
                 >
                   <MessageCircle size={19} />
@@ -539,7 +545,7 @@ export default function App() {
               { q: 'What happens when a threat is detected?', a: 'Our team immediately notifies your designated contact via WhatsApp call/message, documents the incident with screenshots/timestamps, and provides a full report.' },
               { q: 'Is my camera footage secure?', a: 'Absolutely. We use encrypted, read-only remote access. We can only view your cameras — we cannot download or store your footage on our servers.' },
               { q: 'How much does it cost after the free trial?', a: 'We offer flexible, affordable monthly plans customized to your number of cameras and business size. Contact us on WhatsApp to get a personalized quote.' },
-              { q: 'Can I reach you via WhatsApp for video calls?', a: 'Yes! Message or call us directly on +92 332 222 4618. Our team is available 24/7 for support, consultations, and video demonstrations.' },
+              { q: 'Can I reach you via WhatsApp for video calls?', a: 'Yes! Message or call us directly on WhatsApp. Our team is available 24/7 for support, consultations, and video demonstrations.' },
             ].map((faq, i) => (
               <div key={i} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:border-green-300 transition-colors">
                 <button
@@ -574,11 +580,13 @@ export default function App() {
               </div>
               <div>
                 <h3 className="text-white font-extrabold text-xl">Dominion Tech</h3>
-                <a href="mailto:dominiontech@gmail.com" className="text-gray-400 text-sm hover:text-green-400 transition-colors flex items-center gap-1.5 mt-1">
+                <a href="mailto:dominiontechhq@gmail.com" className="text-gray-400 text-sm hover:text-green-400 transition-colors flex items-center gap-1.5 mt-1">
                   <Mail size={16} />
-                  dominiontech@gmail.com
+                  dominiontechhq@gmail.com
                 </a>
-                <button onClick={openWA} className="text-green-400 text-sm hover:text-green-300 transition-colors flex items-center gap-1.5 mt-1">
+                <button 
+                // onClick={openWA} 
+                className="text-green-400 text-sm hover:text-green-300 transition-colors flex items-center gap-1.5 mt-1">
                   <MessageCircle size={16} />
                   +92 332 222 4618 (WhatsApp / Video Call)
                 </button>
@@ -590,7 +598,7 @@ export default function App() {
                 <span className="text-green-500 font-extrabold">24/7</span>"
               </div>
               <button
-                onClick={openWA}
+                // onClick={openWA}
                 className="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-3 rounded-lg text-sm transition-all hover:scale-105 flex items-center gap-2"
               >
                 <MessageCircle size={19} />
@@ -621,7 +629,7 @@ export default function App() {
               We welcome the opportunity to demonstrate how Dominion Tech can strengthen your security operations while reducing risk and improving business visibility. Contact us today to schedule your complimentary 3-Day Free Trial.
             </p>
             <button
-              onClick={openWA}
+              // onClick={openWA}
               className="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-3 rounded-lg text-sm transition-all hover:scale-105 flex items-center gap-2"
             >
               <MessageCircle size={19} />
@@ -634,7 +642,7 @@ export default function App() {
       {/* Footer */}
       <footer className="bg-[#0a0e15] py-5 border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-gray-500 text-xs">© 2024 Dominion Tech. All Rights Reserved.</p>
+          <p className="text-gray-500 text-xs">© 2025 Dominion Tech. All Rights Reserved.</p>
           <div className="flex items-center gap-5">
             <button className="text-gray-500 hover:text-gray-300 text-xs transition-colors">Privacy Policy</button>
             <span className="text-gray-700">|</span>
@@ -653,7 +661,7 @@ export default function App() {
           </div>
         )}
         <button
-          onClick={openWA}
+          // onClick={openWA}
           className="w-16 h-16 bg-green-500 hover:bg-green-600 rounded-full shadow-2xl flex items-center justify-center transition-all hover:scale-110 relative"
           aria-label="Chat on WhatsApp"
         >
